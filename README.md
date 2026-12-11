@@ -13,7 +13,7 @@ Every number in the paper can be reproduced with the scripts below. Expected out
 - `data/coded/averitec_official_stats_codes.csv`: codes for the 219 candidate claims. `row` indexes AVeriTeC train and dev concatenated in that order; `official_statistic` is 1 when the verdict turns on a statistical aggregate that statistical agencies or international statistical bodies publish and revise. Claim texts are not redistributed; scripts join the codes to the public data.
 - `data/coded/second_coding_219.csv`: the first coding (as in `averitec_official_stats_codes.csv`) and an independent second coding of the same 219 claims, made from the written rule without sight of the first codes. Row identifiers and codes only.
 - `data/coded/recall_sample_codes.csv`: codes for the two random samples used to estimate the lexicon's recall (seed 20261207).
-- `data/coded/claim_language_averitec.csv`: hand corrections to the automatic linguistic tags for 9 of the 90 AVeriTeC statements (Section 4.2).
+- `data/coded/claim_language_averitec.csv`: corrections to the automatic linguistic tags for 9 of the 90 AVeriTeC statements (Section 4.2).
 - `data/derived/`: outputs of the scripts (US re-check, Table 2 with confidence intervals, WDI first-versus-current pairs).
 - `schema/verdict_record.schema.json`: JSON Schema for the minimal verdict record of Section 6.1, with the paper's two worked examples in `schema/examples.json`.
 - `figures/`: Figure 1.
@@ -63,7 +63,7 @@ The Kenyan example's source texts (the speech, Africa Check's fact-check and its
 
 Coded 1: national accounts (GDP, growth, sector shares), labour-market figures (employment, unemployment, payrolls), prices and inflation, wage and income aggregates, poverty, population and census figures, trade and the balance of payments, and public debt and debt service.
 Coded 0: budget allocations, programme outputs, projections and model estimates, administrative counts, legal or policy facts, and other claims.
-Procedure: a language model (Claude) proposed a code for each claim under this rule; the author reviewed every code.
+Procedure: a language model (Claude) applied the rule to each claim. A second coder then coded the same claims independently (`data/coded/second_coding_219.csv`).
 
 ## Licences
 

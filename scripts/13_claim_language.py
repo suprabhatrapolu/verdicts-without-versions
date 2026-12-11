@@ -10,7 +10,7 @@ Tags each claim with transparent regular-expression patterns:
   approx    - an approximator or bound attached to a number ('nearly', 'over', 'more than', 'about')
   compare   - a change, comparison, ranking or superlative (needs two values or a whole series)
 A claim 'depends on the time of utterance' if it has no calendar anchor, or has a relative anchor or an
-open-ended span. AVeriTeC tags were checked by hand (data/coded/claim_language_averitec.csv records
+open-ended span. AVeriTeC tags were checked with the help of a language model (data/coded/claim_language_averitec.csv records
 the corrections); other datasets are tagged automatically.
 
 Usage: python3 13_claim_language.py [--list]"""

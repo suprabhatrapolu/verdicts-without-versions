@@ -1,4 +1,4 @@
-"""Section 3.5: agreement between the first coding (model-proposed codes reviewed by the author)
+"""Section 3.5: agreement between the first coding (codes proposed by a language model)
 and an independent second coding of the 219 AVeriTeC candidate claims.
 
 Reads data/coded/second_coding_219.csv (row identifiers and both codes only) and prints the
