@@ -1,0 +1,21 @@
+{
+  "title": "Verdicts Without Versions: replication materials",
+  "upload_type": "software",
+  "description": "Code and data for 'Verdicts Without Versions: The Ethics of Checking Claims Against a Moving Record', a position paper submitted to Computational Linguistics (Special Issue on Ethics in NLP and CL). Includes ALFRED and World Development Indicators vintage extracts, codes for AVeriTeC official-statistics claims, the US re-check, and a JSON Schema for version-indexed verdict records.",
+  "creators": [
+    {
+      "name": "Rapolu, Suprabhat",
+      "affiliation": "Dirmacs",
+      "orcid": "0009-0007-8335-5868"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "fact-checking",
+    "claim verification",
+    "official statistics",
+    "data revisions",
+    "vintages",
+    "NLP ethics"
+  ]
+}

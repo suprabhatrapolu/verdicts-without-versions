@@ -1,0 +1,19 @@
+row,claim_date,claim,gold,accountability,at_claim_date,currency,at_2026_12_04,flipped
+273,2020-07-21,Record monthly job gains,Conflicting,Supported,largest monthly gain 4.80M in 2020-06,Supported,largest monthly gain 4.63M in 2020-06,False
+1284,2020-02-02,Unemployment at a 49-year low,Supported,Supported,2019 low 3.5%; Jan 1970-Dec 2018 low 3.7%,Supported,2019 low 3.5%; Jan 1970-Dec 2018 low 3.7%,False
+1430,2019-12-19,Real wages up 1.1% last year,Supported,Supported,1.07%,Supported,1.16%,False
+1529,2019-11-12,"Manufacturing jobs up over 600,000",Refuted,Refuted,+443k,Refuted,+399k,False
+2403,2019-03-28,"5.5M jobs and 600,000 manufacturing since election",Refuted,Refuted,5.38M; mfg +493k,Refuted,4.88M; mfg +471k,False
+2406,2019-03-28,Most manufacturing jobs in 21 years,Supported,Supported,2018 +264k,Supported,2018 +260k,False
+2408,2019-03-28,"600,000 manufacturing jobs since election",NEE,Refuted,+493k,Refuted,+471k,False
+2414,2019-03-28,5.5M jobs since election,Supported,Supported,5.38M,Refuted,4.88M,True
+2448,2019-03-20,GDP grew 3.1% in 2018 (Q4/Q4),Supported,Supported,3.08%,Refuted,2.13%,True
+2512,2019-03-02,"5.3M jobs, over 600,000 manufacturing",Refuted,Refuted,4.88M; mfg +454k,Refuted,4.43M; mfg +456k,False
+2551,2019-02-19,Minimum wage buys less than in the 1960s,Supported,Supported,1960s peak $11.78 in Jan 2019 dollars,Supported,1960s peak $11.78 in Jan 2019 dollars,False
+2589,2019-02-11,Trade deficit has decreased,Refuted,Refuted,$604bn vs $502bn in 2016,Refuted,$549bn vs $463bn in 2016,False
+2705,2019-02-07,Over 20% of prime-age adults not employed,Conflicting,Supported,20.1% vs 18.2% in Jan 2000,Supported,20.2% vs 18.2% in Jan 2000,False
+2721,2019-02-05,"5.3M jobs and 600,000 manufacturing",Refuted,Refuted,4.88M; mfg +454k,Refuted,4.43M; mfg +456k,False
+2731,2019-02-05,Minority unemployment at record lows,Refuted,Refuted,6.8 vs low 5.9; 4.9 vs low 4.4; 3.2 vs low 2.0,Refuted,7.0 vs low 5.9; 4.8 vs low 4.4; 3.2 vs low 2.0,False
+3077,2020-10-30,"Q3 GDP 33.1%, almost triple the record",NEE,Refuted,33.1%; ratio to previous high 1.98,Refuted,34.9%; ratio to previous high 2.09,False
+3214,2020-10-07,"Lost 22M jobs, added back 11.6M",Supported,Supported,-22.16M; +11.42M,Supported,-21.87M; +11.34M,False
+3220,2020-10-07,Over 30M filed for unemployment,Supported,Supported,57.9M initial claims since mid-March 2020,Supported,57.3M initial claims since mid-March 2020,False

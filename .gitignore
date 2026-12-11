@@ -1,0 +1,8 @@
+# Third-party datasets: fetched by scripts/00_download.sh, not redistributed here
+data/raw/averitec/
+data/raw/knowledge_store/
+data/raw/liar/
+data/raw/multifc/
+data/raw/quantemp/
+__pycache__/
+*.pyc

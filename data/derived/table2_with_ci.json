@@ -1,0 +1,254 @@
+[
+ {
+  "group": "All countries",
+  "n": 2911,
+  "countries": 210,
+  "median": 0.65,
+  "ge0.25": 73,
+  "ge0.5": 58,
+  "ge1.0": 38,
+  "ge0.25_ci": [
+   70,
+   76
+  ],
+  "ge0.5_ci": [
+   54,
+   61
+  ],
+  "ge1.0_ci": [
+   34,
+   42
+  ]
+ },
+ {
+  "group": "Sub-Saharan Africa",
+  "n": 690,
+  "countries": 48,
+  "median": 1.03,
+  "ge0.25": 79,
+  "ge0.5": 68,
+  "ge1.0": 50,
+  "ge0.25_ci": [
+   74,
+   83
+  ],
+  "ge0.5_ci": [
+   63,
+   74
+  ],
+  "ge1.0_ci": [
+   44,
+   57
+  ]
+ },
+ {
+  "group": "South Asia",
+  "n": 90,
+  "countries": 6,
+  "median": 0.93,
+  "ge0.25": 78,
+  "ge0.5": 64,
+  "ge1.0": 48,
+  "ge0.25_ci": [
+   63,
+   90
+  ],
+  "ge0.5_ci": [
+   49,
+   80
+  ],
+  "ge1.0_ci": [
+   24,
+   72
+  ]
+ },
+ {
+  "group": "Middle East, North Africa, Afghanistan & Pakistan",
+  "n": 318,
+  "countries": 23,
+  "median": 0.95,
+  "ge0.25": 78,
+  "ge0.5": 66,
+  "ge1.0": 47,
+  "ge0.25_ci": [
+   68,
+   87
+  ],
+  "ge0.5_ci": [
+   55,
+   76
+  ],
+  "ge1.0_ci": [
+   35,
+   58
+  ]
+ },
+ {
+  "group": "East Asia & Pacific",
+  "n": 471,
+  "countries": 35,
+  "median": 0.7,
+  "ge0.25": 75,
+  "ge0.5": 58,
+  "ge1.0": 41,
+  "ge0.25_ci": [
+   65,
+   84
+  ],
+  "ge0.5_ci": [
+   47,
+   69
+  ],
+  "ge1.0_ci": [
+   30,
+   53
+  ]
+ },
+ {
+  "group": "Latin America & Caribbean",
+  "n": 522,
+  "countries": 40,
+  "median": 0.61,
+  "ge0.25": 73,
+  "ge0.5": 56,
+  "ge1.0": 35,
+  "ge0.25_ci": [
+   66,
+   80
+  ],
+  "ge0.5_ci": [
+   48,
+   64
+  ],
+  "ge1.0_ci": [
+   27,
+   44
+  ]
+ },
+ {
+  "group": "Europe & Central Asia",
+  "n": 779,
+  "countries": 55,
+  "median": 0.45,
+  "ge0.25": 67,
+  "ge0.5": 47,
+  "ge1.0": 22,
+  "ge0.25_ci": [
+   61,
+   73
+  ],
+  "ge0.5_ci": [
+   42,
+   53
+  ],
+  "ge1.0_ci": [
+   17,
+   28
+  ]
+ },
+ {
+  "group": "North America",
+  "n": 41,
+  "countries": 3,
+  "median": 0.25,
+  "ge0.25": 54,
+  "ge0.5": 32,
+  "ge1.0": 10,
+  "ge0.25_ci": [
+   27,
+   73
+  ],
+  "ge0.5_ci": [
+   20,
+   55
+  ],
+  "ge1.0_ci": [
+   0,
+   36
+  ]
+ },
+ {
+  "group": "Low income",
+  "n": 323,
+  "countries": 24,
+  "median": 0.77,
+  "ge0.25": 76,
+  "ge0.5": 63,
+  "ge1.0": 45,
+  "ge0.25_ci": [
+   70,
+   81
+  ],
+  "ge0.5_ci": [
+   56,
+   71
+  ],
+  "ge1.0_ci": [
+   36,
+   54
+  ]
+ },
+ {
+  "group": "Lower middle income",
+  "n": 688,
+  "countries": 47,
+  "median": 0.82,
+  "ge0.25": 76,
+  "ge0.5": 63,
+  "ge1.0": 45,
+  "ge0.25_ci": [
+   70,
+   81
+  ],
+  "ge0.5_ci": [
+   56,
+   70
+  ],
+  "ge1.0_ci": [
+   38,
+   53
+  ]
+ },
+ {
+  "group": "Upper middle income",
+  "n": 871,
+  "countries": 59,
+  "median": 0.53,
+  "ge0.25": 67,
+  "ge0.5": 52,
+  "ge1.0": 35,
+  "ge0.25_ci": [
+   60,
+   74
+  ],
+  "ge0.5_ci": [
+   44,
+   59
+  ],
+  "ge1.0_ci": [
+   28,
+   42
+  ]
+ },
+ {
+  "group": "High income",
+  "n": 1029,
+  "countries": 80,
+  "median": 0.62,
+  "ge0.25": 77,
+  "ge0.5": 58,
+  "ge1.0": 33,
+  "ge0.25_ci": [
+   72,
+   81
+  ],
+  "ge0.5_ci": [
+   52,
+   63
+  ],
+  "ge1.0_ci": [
+   26,
+   40
+  ]
+ }
+]

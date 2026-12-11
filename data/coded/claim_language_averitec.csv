@@ -1,0 +1,10 @@
+row,calendar,event,relative,open_span,source,status,approx,compare,depends_on_utterance_time,note
+208,,,,1,,,,,,ongoing tenure ('has reduced')
+257,,0,,,,,,,,current budget debt; the pandemic phrase dates the borrowing not the stock
+1284,,,,0,,,,,,'as of 2019' fixes the period; 'under the administration' is attribution
+1759,,1,,0,,,,,,closed span: a past presidency
+2083,,,0,,,,,,,'previous year' is anchored to 2018
+2183,,,,0,,,,,,closed span: before Trump took office
+2294,,,,,,,,0,,'more than half' is a bound not a comparison
+2746,,,,,,,,0,,'more than nine million' is a bound not a comparison
+2554,,,,,,,,,1,first clause ('are declaring bankruptcy in record numbers') is unanchored present

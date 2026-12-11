@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use these materials, please cite the paper and this repository."
+title: "Verdicts Without Versions: replication materials"
+authors:
+  - family-names: Rapolu
+    given-names: Suprabhat
+    affiliation: Dirmacs
+    orcid: "https://orcid.org/0009-0007-8335-5868"
+version: "1.0"
+date-released: 2026-12-11
+license: MIT
+repository-code: "https://github.com/suprabhatrapolu/verdicts-without-versions"
+preferred-citation:
+  type: article
+  title: "Verdicts Without Versions: The Ethics of Checking Claims Against a Moving Record"
+  authors:
+    - family-names: Rapolu
+      given-names: Suprabhat
+  journal: "Computational Linguistics (submitted)"
+  year: 2026

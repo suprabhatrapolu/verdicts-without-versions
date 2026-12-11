@@ -1,0 +1,43 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/suprabhatrapolu/verdicts-without-versions/schema/verdict_record.schema.json",
+  "title": "Version-indexed verdict record",
+  "description": "Minimal record for a verdict on a claim about a revisable record (Section 6.1 of 'Verdicts Without Versions').",
+  "type": "object",
+  "required": ["claim", "claim_time", "claim_kind", "series", "measure", "reference_period", "question", "record_vintage", "tolerance", "availability_lag_days", "verdict"],
+  "properties": {
+    "claim": {"type": "string", "description": "The claim as uttered."},
+    "claim_time": {"type": "string", "format": "date", "description": "t_c: when this utterance was made. A repost is a new claim with its own time."},
+    "speaker": {"type": "string"},
+    "claim_kind": {"enum": ["period", "vintage", "revision"], "description": "period: asserts a value for a reference period; vintage: asserts what a named release said; revision: asserts the difference between two releases."},
+    "series": {"type": "string", "description": "Series and publisher, e.g. 'US nonfarm payroll employment (BLS), PAYEMS'."},
+    "measure": {"type": "string", "description": "e.g. 'change in level', 'Q4-over-Q4 growth', 'annual-average growth'."},
+    "reference_period": {"type": "string", "description": "Valid time: the period the figure describes."},
+    "named_vintage": {"type": ["string", "null"], "description": "For vintage claims: the release the speaker named."},
+    "question": {"enum": ["accountability", "currency"], "description": "accountability: record available at t_c minus the lag; currency: record available at checking time."},
+    "record_vintage": {"type": "string", "description": "Transaction time: release identifier or vintage date of the record used."},
+    "checked_at": {"type": "string", "format": "date"},
+    "availability_lag_days": {"type": "integer", "minimum": 0, "description": "delta: how long before t_c a release must have been published to count as available."},
+    "tolerance": {
+      "type": "object",
+      "required": ["kind", "value"],
+      "properties": {
+        "kind": {"enum": ["relative", "absolute_points", "exact", "ranking", "comparison", "threshold"]},
+        "value": {"type": ["number", "null"], "description": "0.05 for 5% relative; 0.25 for 0.25 percentage points."}
+      }
+    },
+    "record_value": {"type": ["number", "string", "null"]},
+    "verdict": {"enum": ["Supported", "Refuted", "Not Enough Info", "Not applicable"]},
+    "other_verdict": {
+      "type": ["object", "null"],
+      "description": "The verdict under the other question, when computed.",
+      "properties": {
+        "question": {"enum": ["accountability", "currency"]},
+        "record_vintage": {"type": "string"},
+        "record_value": {"type": ["number", "string", "null"]},
+        "verdict": {"enum": ["Supported", "Refuted", "Not Enough Info", "Not applicable"]}
+      }
+    },
+    "revision_note": {"type": ["string", "null"]}
+  }
+}

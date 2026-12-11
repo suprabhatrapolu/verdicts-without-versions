@@ -1,0 +1,56 @@
+[
+  {
+    "claim": "Since US President Trump's election in November 2016, 5.5 million new jobs have been created.",
+    "claim_time": "2019-03-28",
+    "speaker": "Donald Trump",
+    "claim_kind": "period",
+    "series": "US nonfarm payroll employment (BLS), ALFRED series PAYEMS",
+    "measure": "change in level",
+    "reference_period": "2016-11 to 2019-02",
+    "named_vintage": null,
+    "question": "accountability",
+    "record_vintage": "2019-03-28",
+    "checked_at": "2026-12-04",
+    "availability_lag_days": 0,
+    "tolerance": {
+      "kind": "relative",
+      "value": 0.05
+    },
+    "record_value": 5.378,
+    "verdict": "Supported",
+    "other_verdict": {
+      "question": "currency",
+      "record_vintage": "2026-12-04",
+      "record_value": 4.884,
+      "verdict": "Refuted"
+    },
+    "revision_note": "Lowered by later benchmark revisions."
+  },
+  {
+    "claim": "In 2018, provisional estimates show the economy grew by 6.1%.",
+    "claim_time": "2019-04-04",
+    "speaker": "Uhuru Kenyatta",
+    "claim_kind": "vintage",
+    "series": "Kenya real GDP (KNBS)",
+    "measure": "annual growth",
+    "reference_period": "2018",
+    "named_vintage": "provisional estimates available on 2019-04-04",
+    "question": "accountability",
+    "record_vintage": "Estimate for 2018 in the National Treasury's 2019 budget policy statement, as reported in Africa Check's fact-check of the address (April 2019); KNBS quarterly estimates for Q1-Q3 2018 were 5.8%, 6.2% and 6.0%",
+    "checked_at": "2026-12-04",
+    "availability_lag_days": 0,
+    "tolerance": {
+      "kind": "absolute_points",
+      "value": 0.25
+    },
+    "record_value": 6.0,
+    "verdict": "Supported",
+    "other_verdict": {
+      "question": "currency",
+      "record_vintage": "World Development Indicators, edition 2022-07 onward",
+      "record_value": 5.648,
+      "verdict": "Not applicable"
+    },
+    "revision_note": "6.3% in the Economic Survey of April 2019; 5.6% after the 2021 revision and rebasing (base year 2016)."
+  }
+]

@@ -1,0 +1,220 @@
+row,split,label,location_ISO_code,claim_date,official_statistic
+22,train,Supported,KE,23-8-2020,0
+23,train,Not Enough Evidence,KE,23-8-2020,0
+25,train,Supported,KE,23-8-2020,0
+33,train,Supported,KE,23-8-2020,0
+35,train,Not Enough Evidence,GH,22-8-2020,1
+40,train,Supported,KE,22-8-2020,0
+42,train,Supported,KE,22-8-2020,0
+67,train,Conflicting Evidence/Cherrypicking,US,19-8-2020,0
+69,train,Supported,,18-8-2020,1
+70,train,Supported,US,18-8-2020,0
+74,train,Conflicting Evidence/Cherrypicking,US,17-8-2020,0
+158,train,Supported,US,3-8-2020,1
+170,train,Supported,US,2-8-2020,0
+174,train,Supported,KE,1-8-2020,0
+180,train,Supported,KE,1-8-2020,0
+183,train,Supported,KE,1-8-2020,0
+189,train,Supported,KE,1-8-2020,0
+191,train,Not Enough Evidence,ZA,1-8-2020,0
+208,train,Supported,GH,28-7-2020,1
+234,train,Supported,GH,24-7-2020,0
+251,train,Refuted,KE,23-7-2020,0
+257,train,Supported,,23-7-2020,1
+273,train,Conflicting Evidence/Cherrypicking,US,21-7-2020,1
+395,train,Supported,NZ,1-7-2020,1
+431,train,Supported,US,25-6-2020,0
+536,train,Supported,NG,12-6-2020,1
+539,train,Supported,NG,12-6-2020,1
+540,train,Not Enough Evidence,NG,12-6-2020,1
+548,train,Supported,NG,12-6-2020,1
+565,train,Not Enough Evidence,ZA,10-6-2020,0
+570,train,Supported,US,10-6-2020,1
+661,train,Refuted,US,27-5-2020,0
+710,train,Refuted,US,17-5-2020,0
+713,train,Not Enough Evidence,US,17-5-2020,0
+737,train,Refuted,KE,12-5-2020,1
+845,train,Supported,AU,20-4-2020,0
+921,train,Supported,NG,8-4-2020,1
+1139,train,Supported,US,8-3-2020,0
+1189,train,Supported,GH,28-2-2020,1
+1234,train,Refuted,IN,16-2-2020,0
+1284,train,Supported,,2-2-2020,1
+1285,train,Refuted,,2-2-2020,1
+1297,train,Supported,US,30-1-2020,1
+1340,train,Supported,NG,19-1-2020,1
+1341,train,Supported,NG,19-1-2020,1
+1344,train,Supported,NG,19-1-2020,1
+1345,train,Supported,NG,19-1-2020,1
+1353,train,Not Enough Evidence,KE,14-1-2020,1
+1360,train,Not Enough Evidence,KE,14-1-2020,1
+1430,train,Supported,US,19-12-2019,1
+1453,train,Refuted,US,10-12-2019,0
+1493,train,Refuted,US,23-11-2019,0
+1523,train,Refuted,US,12-11-2019,0
+1529,train,Refuted,US,12-11-2019,1
+1531,train,Refuted,GB,12-11-2019,1
+1539,train,Supported,ZA,9-11-2019,0
+1563,train,Supported,NG,1-11-2019,1
+1623,train,Not Enough Evidence,US,16-10-2019,1
+1639,train,Supported,NG,10-10-2019,0
+1647,train,Not Enough Evidence,NG,10-10-2019,0
+1650,train,Not Enough Evidence,NG,10-10-2019,0
+1652,train,Supported,NG,10-10-2019,0
+1653,train,Not Enough Evidence,NG,10-10-2019,0
+1654,train,Not Enough Evidence,NG,10-10-2019,0
+1666,train,Not Enough Evidence,NG,10-10-2019,0
+1670,train,Refuted,NG,10-10-2019,0
+1676,train,Not Enough Evidence,NG,10-10-2019,0
+1677,train,Supported,NG,10-10-2019,0
+1701,train,Not Enough Evidence,US,3-10-2019,0
+1706,train,Not Enough Evidence,NG,2-10-2019,0
+1707,train,Not Enough Evidence,NG,2-10-2019,0
+1712,train,Supported,NG,2-10-2019,0
+1715,train,Refuted,NG,2-10-2019,0
+1716,train,Refuted,NG,2-10-2019,0
+1741,train,Supported,IN,21-9-2019,0
+1754,train,Refuted,US,12-9-2019,0
+1755,train,Refuted,,12-9-2019,0
+1759,train,Refuted,US,10-9-2019,1
+1760,train,Supported,,10-9-2019,1
+1764,train,Refuted,CN,9-9-2019,0
+1814,train,Not Enough Evidence,NG,22-8-2019,0
+1876,train,Refuted,US,30-7-2019,0
+1933,train,Not Enough Evidence,KE,10-7-2019,1
+1934,train,Refuted,IE,9-7-2019,1
+1944,train,Supported,AU,9-7-2019,1
+1966,train,Not Enough Evidence,GB,4-7-2019,0
+1988,train,Refuted,KE,28-6-2019,0
+2002,train,Supported,KE,28-6-2019,0
+2013,train,Supported,KE,28-6-2019,0
+2020,train,Conflicting Evidence/Cherrypicking,US,27-6-2019,0
+2023,train,Refuted,US,27-6-2019,1
+2026,train,Refuted,US,27-6-2019,1
+2053,train,Not Enough Evidence,ZA,23-6-2019,0
+2076,train,Supported,KE,13-6-2019,1
+2077,train,Supported,KE,13-6-2019,1
+2083,train,Supported,KE,13-6-2019,1
+2086,train,Supported,KE,13-6-2019,1
+2091,train,Supported,KE,13-6-2019,1
+2092,train,Supported,KE,13-6-2019,1
+2097,train,Supported,KE,13-6-2019,1
+2154,train,Supported,KE,21-5-2019,0
+2157,train,Supported,US,21-5-2019,0
+2183,train,Refuted,US,14-5-2019,1
+2185,train,Not Enough Evidence,US,14-5-2019,0
+2205,train,Refuted,US,6-5-2019,1
+2225,train,Supported,AU,29-4-2019,1
+2270,train,Supported,IL,15-4-2019,1
+2271,train,Supported,US,15-4-2019,1
+2294,train,Supported,US,9-4-2019,1
+2298,train,Not Enough Evidence,US,7-4-2019,1
+2304,train,Supported,KE,5-4-2019,1
+2305,train,Supported,KE,5-4-2019,1
+2314,train,Supported,KE,4-4-2019,1
+2315,train,Supported,KE,4-4-2019,1
+2317,train,Supported,KE,4-4-2019,1
+2319,train,Supported,,4-4-2019,1
+2321,train,Supported,KE,4-4-2019,1
+2328,train,Supported,KE,4-4-2019,1
+2330,train,Supported,,4-4-2019,1
+2332,train,Supported,KE,4-4-2019,1
+2335,train,Supported,KE,4-4-2019,1
+2337,train,Not Enough Evidence,KE,4-4-2019,1
+2338,train,Supported,KE,4-4-2019,1
+2340,train,Supported,KE,4-4-2019,1
+2344,train,Supported,KE,4-4-2019,1
+2351,train,Conflicting Evidence/Cherrypicking,KE,4-4-2019,1
+2353,train,Supported,,4-4-2019,1
+2369,train,Refuted,KE,4-4-2019,1
+2370,train,Conflicting Evidence/Cherrypicking,KE,4-4-2019,1
+2390,train,Refuted,,1-4-2019,1
+2403,train,Refuted,US,28-3-2019,1
+2406,train,Supported,US,28-3-2019,1
+2408,train,Not Enough Evidence,US,28-3-2019,1
+2414,train,Supported,US,28-3-2019,1
+2448,train,Supported,US,20-3-2019,1
+2449,train,Conflicting Evidence/Cherrypicking,,20-3-2019,0
+2459,train,Refuted,US,15-3-2019,0
+2469,train,Refuted,US,12-3-2019,0
+2494,train,Refuted,AU,3-3-2019,0
+2512,train,Refuted,US,2-3-2019,1
+2522,train,Refuted,US,25-2-2019,0
+2523,train,Refuted,US,25-2-2019,1
+2526,train,Conflicting Evidence/Cherrypicking,ZA,23-2-2019,1
+2527,train,Supported,ZA,23-2-2019,1
+2536,train,Supported,ZA,20-2-2019,0
+2537,train,Not Enough Evidence,ZA,20-2-2019,0
+2539,train,Supported,ZA,20-2-2019,0
+2540,train,Supported,ZA,20-2-2019,0
+2544,train,Not Enough Evidence,ZA,20-2-2019,0
+2551,train,Supported,US,19-2-2019,1
+2554,train,Refuted,US,19-2-2019,1
+2589,train,Refuted,US,11-2-2019,1
+2630,train,Refuted,AU,7-2-2019,0
+2695,train,Supported,ZA,7-2-2019,0
+2705,train,Conflicting Evidence/Cherrypicking,US,7-2-2019,1
+2720,train,Refuted,IN,5-2-2019,1
+2721,train,Refuted,US,5-2-2019,1
+2723,train,Refuted,US,5-2-2019,1
+2724,train,Supported,IE,5-2-2019,1
+2726,train,Supported,IE,5-2-2019,1
+2731,train,Refuted,US,5-2-2019,1
+2734,train,Refuted,IN,5-2-2019,1
+2737,train,Refuted,US,5-2-2019,1
+2743,train,Supported,NG,2-2-2019,1
+2745,train,Refuted,,2-2-2019,0
+2746,train,Supported,,2-2-2019,1
+2748,train,Supported,,2-2-2019,1
+2750,train,Refuted,NG,2-2-2019,1
+2754,train,Supported,ZA,1-2-2019,0
+2756,train,Supported,US,30-1-2019,0
+2768,train,Refuted,NG,16-1-2019,1
+2778,train,Supported,NG,1-1-2019,1
+2779,train,Supported,NG,1-1-2019,1
+2818,train,Refuted,GB,1-9-2018,0
+2842,train,Supported,IN,26-5-2018,1
+2850,train,Supported,IN,26-5-2018,1
+2887,train,Refuted,DE,7-3-2017,0
+2928,train,Refuted,US,17-12-2015,0
+2956,train,Supported,KE,22-8-1922,0
+2958,train,Not Enough Evidence,KE,22-8-1922,0
+2959,train,Refuted,KE,22-8-1922,0
+3077,dev,Not Enough Evidence,US,30-10-2020,1
+3122,dev,Refuted,IN,22-10-2020,1
+3139,dev,Refuted,IN,19-10-2020,1
+3143,dev,Supported,,18-10-2020,0
+3193,dev,Supported,NG,10-10-2020,1
+3211,dev,Conflicting Evidence/Cherrypicking,NZ,8-10-2020,1
+3214,dev,Supported,US,7-10-2020,1
+3215,dev,Supported,US,7-10-2020,0
+3218,dev,Refuted,ZW,7-10-2020,0
+3220,dev,Supported,US,7-10-2020,1
+3234,dev,Refuted,NG,5-10-2020,1
+3262,dev,Supported,NG,1-10-2020,1
+3263,dev,Supported,NG,1-10-2020,1
+3266,dev,Supported,NG,1-10-2020,1
+3271,dev,Supported,NG,1-10-2020,1
+3272,dev,Supported,NG,1-10-2020,1
+3273,dev,Supported,NG,1-10-2020,1
+3275,dev,Supported,NG,1-10-2020,1
+3279,dev,Supported,NG,1-10-2020,1
+3282,dev,Supported,NG,1-10-2020,1
+3283,dev,Supported,NG,1-10-2020,1
+3284,dev,Supported,NG,1-10-2020,1
+3285,dev,Supported,NG,1-10-2020,1
+3286,dev,Supported,NG,1-10-2020,1
+3289,dev,Supported,NG,1-10-2020,1
+3290,dev,Supported,NG,1-10-2020,1
+3292,dev,Supported,NG,1-10-2020,1
+3296,dev,Supported,NG,1-10-2020,1
+3297,dev,Not Enough Evidence,NG,1-10-2020,0
+3299,dev,Supported,NG,1-10-2020,1
+3392,dev,Conflicting Evidence/Cherrypicking,US,17-9-2020,0
+3422,dev,Not Enough Evidence,NG,13-9-2020,1
+3425,dev,Supported,NG,13-9-2020,1
+3481,dev,Not Enough Evidence,CN,4-9-2020,1
+3482,dev,Refuted,CN,4-9-2020,1
+3503,dev,Not Enough Evidence,NG,1-9-2020,0
+3507,dev,Refuted,IN,1-9-2020,1
+3526,dev,Not Enough Evidence,ZA,31-8-2020,0
